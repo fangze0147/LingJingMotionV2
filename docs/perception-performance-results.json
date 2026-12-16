@@ -1,0 +1,70 @@
+{
+  "completed": true,
+  "duration_s": 600.0160000000033,
+  "window_visible": true,
+  "canvas": [
+    1280,
+    720
+  ],
+  "render_fps": 36.7623530039197,
+  "lowest_10s_render_fps": 34.3,
+  "input_hz": 27.840924242020062,
+  "camera_samples": 16705,
+  "valid_camera_samples": 1446,
+  "peak_particles": 1837,
+  "mean_particles": 895.6524163568773,
+  "frame_time": {
+    "mean_ms": 27.20033547919191,
+    "p95_ms": 32.00000000651926,
+    "max_ms": 47.00000000593718
+  },
+  "processing_time": {
+    "mean_ms": 5.818825668706303,
+    "p95_ms": 7.9923000012058765,
+    "max_ms": 17.08679999865126
+  },
+  "post_capture_to_draw": {
+    "mean_ms": 27.733014067612988,
+    "p95_ms": 46.999999991385266,
+    "max_ms": 78.99999999790452
+  },
+  "stages": {
+    "capture": {
+      "mean_ms": 20.17958857233391,
+      "p95_ms": 39.576700000907294,
+      "max_ms": 83.18560000043362
+    },
+    "conversion": {
+      "mean_ms": 0.30996188562954624,
+      "p95_ms": 0.3651000006357208,
+      "max_ms": 10.255400004098192
+    },
+    "inference": {
+      "mean_ms": 12.161118108355135,
+      "p95_ms": 19.42850000341423,
+      "max_ms": 35.47400000388734
+    },
+    "features": {
+      "mean_ms": 0.03921797062755796,
+      "p95_ms": 0.10469999688211828,
+      "max_ms": 0.2575000107754022
+    },
+    "recording": {
+      "mean_ms": 0.18753038611505135,
+      "p95_ms": 0.23750000400468707,
+      "max_ms": 9.578299999702722
+    },
+    "total": {
+      "mean_ms": 32.8774169230612,
+      "p95_ms": 53.52280000806786,
+      "max_ms": 105.32440000679344
+    },
+    "post_capture": {
+      "mean_ms": 12.69782835072729,
+      "p95_ms": 20.2696000051219,
+      "max_ms": 36.17300000041723
+    }
+  },
+  "software_targets_pass": true,
+  "limitations": "Synthetic effects; real camera may see no hands. Sensor exposure, OS camera buffers and physical display delay excluded. Not human gesture accuracy or physical motion-to-photon latency."
+}

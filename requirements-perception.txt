@@ -1,0 +1,5 @@
+# Windows x64 / Python 3.12
+mediapipe==1.1.1
+opencv-contrib-python==5.0.0.93
+numpy==2.4.6
+matplotlib==3.11.2
